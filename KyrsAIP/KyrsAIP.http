@@ -1,0 +1,6 @@
+@KyrsAIP_HostAddress = http://localhost:5036
+
+GET {{KyrsAIP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
